@@ -36,5 +36,5 @@ export CARGO_NET_OFFLINE=true
 %py_build
 
 %files
-%{py_sitedir}/vcsgraph
-%{py_sitedir}/vcsgraph-*.*-info
+%{py_platsitedir}/vcsgraph
+%{py_platsitedir}/vcsgraph-*.*-info
