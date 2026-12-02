@@ -1,3 +1,6 @@
+# The Rust extension is built without DWARF, so the debugsource file list is empty.
+%undefine _debugsource_packages
+
 Name:		python-vcsgraph
 Version:	0.3.3
 Release:	1
